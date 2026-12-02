@@ -251,6 +251,9 @@ Three extension points, none of which need a change to trapline:
   timeout_ms = 2000   # killed after this; a failing handler warns, never blocks
   ```
 
+  See `examples/lua-handlers/` for two worked in Lua: a staged-secret commit
+  guard and a sandbox rule that hides `.env*`.
+
 - **Agent adapters.** `trapline agent foo` runs `trapline-agent-foo` from `PATH`
   (like `git foo`). The adapter translates its agent's hook payload to an Event,
   calls `trapline eval` (Event JSON on stdin, Decision JSON on stdout), and
