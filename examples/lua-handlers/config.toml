@@ -1,0 +1,13 @@
+use = ["git"]
+
+[[handler]]
+id      = "secrets"
+command = ["nvim", "--clean", "-l", "examples/lua-handlers/secrets.lua"]
+phase   = ["pre"]
+tool    = ["git"]
+timeout_ms = 3000
+
+[[handler]]
+id      = "hide"
+command = ["nvim", "--clean", "-l", "examples/lua-handlers/hide.lua"]
+phase   = ["sandbox"]
